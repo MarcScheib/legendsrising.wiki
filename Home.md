@@ -2,13 +2,15 @@
 
 ## vhost config
 
-`    <VirtualHost *:80>
-        DocumentRoot "C:\Users\USER\IntelliJ Projects\legendsrising\public"
-        ServerName lr.local
-        ServerAlias www.lr.local
-	    <Directory "C:\Users\USER\IntelliJ Projects\legendsrising\public">
-                Order allow,deny
-                Allow from all
-                Require all granted
-	    </Directory>
-    </VirtualHost>`
+```
+<VirtualHost *:80>
+    DocumentRoot "C:\Users\USER\IntelliJ Projects\legendsrising\public"
+    ServerName lr.local
+    ServerAlias www.lr.local
+    <Directory "C:\Users\USER\IntelliJ Projects\legendsrising\public">
+            Order allow,deny
+            Allow from all
+            Require all granted
+    </Directory>
+</VirtualHost>
+```
