@@ -2,6 +2,7 @@
 
 ## vhost config
 
+Add this to your **httpd-vhosts.conf**. In addition, uncomment **NameVirtualHost *:80**.
 ```
 <VirtualHost *:80>
     DocumentRoot "C:\Users\USER\IntelliJ Projects\legendsrising\public"
