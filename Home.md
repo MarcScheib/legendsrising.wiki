@@ -2,7 +2,8 @@
 
 ## vhost config
 
-`<VirtualHost *:80>
+`
+<VirtualHost *:80>
     DocumentRoot "C:\Users\USER\IntelliJ Projects\legendsrising\public"
     ServerName lr.local
     ServerAlias www.lr.local
@@ -11,4 +12,5 @@
                 Allow from all
                 Require all granted
 	</Directory>
-</VirtualHost>`
+</VirtualHost>
+`
