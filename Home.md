@@ -12,6 +12,7 @@ Add this to your **httpd-vhosts.conf**. In addition, uncomment **NameVirtualHost
             Order allow,deny
             Allow from all
             Require all granted
+            AllowOverride All
     </Directory>
 </VirtualHost>
 ```
