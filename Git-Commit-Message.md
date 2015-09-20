@@ -1,7 +1,7 @@
 The git commit message should have the following format:
 
 ```
-[<ISSUE NUMBER>] <MODULE>: <SHORT DESCRIPTION>
+[<ISSUE NUMBER>] <MODULE>: <SHORT DESCRIPTION IN IMPERATIVE>
 
 <MESSAGE>
 
