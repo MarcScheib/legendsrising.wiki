@@ -1,6 +1,7 @@
 NodeJS & NPM: add to Path: 
 ```
-C:\Users\marc\AppData\Roaming\npm\node_modules\npm;C:\Users\marc\AppData\Roaming\npm
+C:\Users\xyz\AppData\Roaming\npm\node_modules\npm
+C:\Users\xyz\AppData\Roaming\npm
 ```
 
 Python (> 2.5 && < 3.0):
