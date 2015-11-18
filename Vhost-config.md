@@ -1,7 +1,3 @@
-# Welcome to the legendsrising wiki!
-
-## vhost config
-
 Add this to your **httpd-vhosts.conf**. In addition, uncomment **NameVirtualHost *:80**.
 ```
 <VirtualHost *:80>
