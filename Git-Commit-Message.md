@@ -36,5 +36,5 @@ Just as in the **subject**, use the imperative, present tense: "change" not "cha
 The body should include the motivation for the change and contrast this with previous behavior.
 
 ### Diff
-
+Add the diff of the commit from `git diff HEAD --stat=73`
 A git diff from a sub directory is possible with the parameter ```--relative```.
