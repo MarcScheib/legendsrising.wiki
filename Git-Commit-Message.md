@@ -12,8 +12,6 @@ The git commit message should have the following format:
 
 The placeholders (in < and >) need to be replaced. Line length guide needs to be used for commit, i.e. the title line has max. 50 characters and all other lines have a maximum of 72 characters.
 
-A git diff from a sub directory is possible with the parameter ```--relative```.
-
 ### Type
 
 If the prefix is `feat`, `fix` or `perf`, it will always appear in the changelog.
@@ -22,8 +20,7 @@ Other prefixes are up to your discretion. Suggested prefixes are `docs`, `chore`
 
 ### Scope
 
-The scope could be anything specifying place of the commit change. For example `$location`,
-`$browser`, `$compile`, `$rootScope`, `ngHref`, `ngClick`, `ngView`, etc...
+The scope could be anything specifying place of the commit change.
 
 ### Subject
 
@@ -37,3 +34,7 @@ The subject contains succinct description of the change:
 
 Just as in the **subject**, use the imperative, present tense: "change" not "changed" nor "changes".
 The body should include the motivation for the change and contrast this with previous behavior.
+
+### Diff
+
+A git diff from a sub directory is possible with the parameter ```--relative```.
