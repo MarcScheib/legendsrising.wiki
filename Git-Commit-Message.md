@@ -49,3 +49,4 @@ The body should include the motivation for the change and contrast this with pre
 ### Diff
 Add the diff of the commit from `git diff HEAD --stat=73`
 A git diff from a sub directory is possible with the parameter ```--relative```.
+Filter can be used via ```--diff-filter=[(A|C|D|M|R|T|U|X|B)…​[*]]```.
