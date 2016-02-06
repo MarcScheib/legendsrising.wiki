@@ -1,4 +1,4 @@
-# Create a new release by following these setps:
+# Create a new release
 
 1. Start a new Release via Git Flow with the semantic version x.y.z based on the previous version.
     1. Increase x by one if there are major changes, set y and z to 0.
