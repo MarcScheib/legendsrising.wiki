@@ -15,7 +15,9 @@ chore(all): prepare release x.y.z
 ```
 5. Push the result.
 6. Git-Flow finish the release.
-
+7. On GitHub, go to Releases. Click on the new Release and then Edit Tag on the following Page.
+8. As a Title, type "LegendsRising x.y.z", as a text copy in the recent release notes from doc/CHANGELOG.md.
+9. Press "Publish Release"
 
 
 # Version Number Increasement
